@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>amirali</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&family=Khahna&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#ff5fa2">
+
+<style>
+:root{
+    --pink:#ff5fa2;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn', sans-serif;
+    font-weight:600;
+}
+body{
+    background:linear-gradient(135deg,#fff,#ffe6f2);
+    overflow-x:hidden;
+}
+
+/* ذرات */
+.particles{position:fixed;inset:0;z-index:-1;}
+.particle{
+    position:absolute;
+    background:radial-gradient(circle,var(--pink),transparent);
+    border-radius:50%;
+    opacity:.55;
+    animation:float 22s infinite ease-in-out;
+}
+@keyframes float{
+    0%{transform:translate(0,0)}
+    50%{transform:translate(-40px,-60px)}
+    100%{transform:translate(0,0)}
+}
+
+/* هدر */
+header{text-align:center;padding:45px 10px;}
+.logo{
+    font-size:3.5rem;
+    font-weight:800;
+    color:var(--pink);
+    text-shadow:0 0 25px rgba(255,95,162,.5);
+}
+
+/* محصولات */
+.products-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:22px;
+    padding:20px;
+}
+.product-card{
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    display:flex;
+    flex-direction:column;
+    transition:.4s;
+}
+.product-card:hover{transform:translateY(-6px);}
+.product-title{
+    color:var(--pink);
+    font-size:1.15rem;
+    margin-bottom:10px;
+    font-weight:800;
+}
+.product-description{
+    font-size:.95rem;
+    margin-bottom:18px;
+    flex-grow:1;
+}
+
+/* دکمه */
+.buy-btn{
+    text-decoration:none;
+    background:var(--pink);
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    font-weight:800;
+    animation:pulse 1.8s infinite;
+}
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(255,95,162,.7)}
+    70%{box-shadow:0 0 0 14px rgba(255,95,162,0)}
+}
+
+/* موبایل 3 در 3 */
+@media(max-width:768px){
+    .products-grid{grid-template-columns:repeat(3,1fr);}
+}
+
+/* هشدار */
+.warning{
+    margin:45px auto;
+    max-width:950px;
+    background:#fff0f7;
+    border-right:6px solid var(--pink);
+    padding:22px;
+    border-radius:14px;
+    font-size:1rem;
+    font-weight:700;
+}
+.warning strong{color:var(--pink);}
+
+/* متن پایین */
+.footer-text{
+    max-width:950px;
+    margin:30px auto 50px;
+    font-family:'Khahna', sans-serif;
+    font-size:1.05rem;
+    line-height:2.1;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<header>
+    <div class="logo">amirali</div>
+</header>
+
+<main class="products-grid">
+
+<!-- محصولات قبلی -->
+<div class="product-card">
+<h3 class="product-title">کانفیگ تلگرام پرسرعت</h3>
+<p class="product-description">اتصال پایدار مخصوص استفاده روزانه تلگرام</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">کانفیگ ضد محدودیت</h3>
+<p class="product-description">مناسب اینترنت ضعیف و ناپایدار</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">شماره مجازی تلگرام</h3>
+<p class="product-description>">   
+    کد دهی انی با کیفیت بالا بدون فریز</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">کانفیگ اختصاصی</h3>
+<p class="product-description">بهینه‌شده برای استفاده طولانی</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">شماره مجازی دائم</h3>
+<p class="product-description">مناسب برای اکانت اصلی تلگرام</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">کانفیگ VIP تلگرام</h3>
+<p class="product-description">بالاترین سرعت و کمترین پینگ</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<!-- ✅ محصولات جدید -->
+<div class="product-card">
+<h3 class="product-title">ساخت سایت اختصاصی</h3>
+<p class="product-description">
+طراحی سایت اختصاصی با ظاهر حرفه‌ای، ریسپانسیو، مناسب کسب‌وکار و فروش آنلاین
+</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">ساخت ربات تلگرام اختصاصی</h3>
+<p class="product-description">
+ربات تلگرام طبق نیاز شما (فروش، عضویت، مدیریت، پرداخت و امکانات اختصاصی)
+</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+<div class="product-card">
+<h3 class="product-title">خرید ارز تلگرامی</h3>
+<p class="product-description">
+خرید و فروش انواع ارز و آیتم‌های تلگرامی با تسویه سریع و امن
+</p>
+<a href="https://t.me/ID_AmiirAli" class="buy-btn">سفارش</a>
+</div>
+
+</main>
+
+<div class="warning">
+<strong>مهم:</strong>
+این سایت فقط برای دیدن محصولات میباشد و میبایست برای خرید روی دکمه سفارش ضربه بزنید تا وارد تلگرام و پیوی ادمین شوید.
+</div>
+
+<div class="footer-text">
+کلیه خدمات ارائه‌شده مربوط به کانفیگ تلگرام، شماره مجازی و خدمات دیجیتال بوده و مسئولیت استفاده بر عهده کاربر می‌باشد.
+</div>
+
+<script>
+const container=document.querySelector('.particles');
+for(let i=0;i<30;i++){
+    const p=document.createElement('div');
+    const s=Math.random()*10+8;
+    p.className='particle';
+    p.style.width=s+'px';
+    p.style.height=s+'px';
+    p.style.top=Math.random()*100+'%';
+    p.style.left=Math.random()*100+'%';
+    p.style.animationDelay=Math.random()*10+'s';
+    container.appendChild(p);
+}
+</script>
+
+</body>
+</html>
